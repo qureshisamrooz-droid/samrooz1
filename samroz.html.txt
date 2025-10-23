@@ -1,0 +1,9 @@
+<from>
+<fieldset>
+<legend>email*</legend>
+<input type ="email"/>
+</fieldset>
+<fieldset>
+<legend>your full name*</legend>
+<input type = "text"/>
+</form>
